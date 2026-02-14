@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>View Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Create Profile</a>
+            <a class="active" href="view.html" aria-current="page">View Profile</a>
+        </div>
+    </div>
+</nav>
+
+<main class="container stack" id="profile-view">
+    <section class="card section profile-summary">
+        <div class="summary-main">
+            <div class="avatar" id="view-avatar">SL</div>
+            <div>
+                <h1 id="view-name">Student Name</h1>
+                <p class="muted" id="view-meta">Grade, School, Location</p>
+                <p class="headline" id="view-headline">Professional headline or focus area</p>
+            </div>
+        </div>
+        <div class="summary-actions">
+            <a class="btn primary" href="profile.html">Edit profile</a>
+            <button class="btn ghost" id="download-summary" type="button">Copy summary</button>
+        </div>
+    </section>
+
+    <section class="card section">
+        <h2>About</h2>
+        <p id="view-about" class="muted">Add a short summary about yourself.</p>
+    </section>
+
+    <section class="grid-two">
+        <div class="card section">
+            <h2>Skills</h2>
+            <div class="tag-list" id="view-skills"></div>
+        </div>
+        <div class="card section">
+            <h2>Certificates</h2>
+            <ul id="view-certificates" class="mini-list"></ul>
+        </div>
+    </section>
+
+    <section class="grid-two">
+        <div class="card section">
+            <h2>Achievements</h2>
+            <p id="view-achievements" class="muted"></p>
+        </div>
+        <div class="card section">
+            <h2>Extracurriculars</h2>
+            <p id="view-activities" class="muted"></p>
+        </div>
+    </section>
+
+    <section class="card section notice" id="empty-state">
+        <h2>No saved profile yet</h2>
+        <p>Create your profile to see it here. Your data is saved locally in this browser.</p>
+        <a class="btn primary" href="profile.html">Create profile</a>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

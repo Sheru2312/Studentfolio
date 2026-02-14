@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Studentfolio - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a class="active" href="index.html" aria-current="page">Home</a>
+            <a href="profile.html">Create Profile</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="certificates-section.html">Certificates</a>
+            <a href="sample.html">Sample</a>
+            <a href="login.html">Login</a>
+        </div>
+        <form class="nav-search" action="people.html" method="get">
+            <input class="search-input nav-search-input" type="search" name="q" placeholder="Search students">
+            <a class="btn ghost nav-search-button" href="people.html">Directory</a>
+        </form>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <p class="eyebrow">For students ages 12-17</p>
+            <h1>Build a clear, professional student profile in minutes.</h1>
+            <p class="lede">Studentfolio helps you organize skills, achievements, activities, and certificates in a clean, LinkedIn-inspired layout. No feeds. Just your story.</p>
+            <div class="hero-actions">
+                <a class="btn primary" href="profile.html">Create your profile</a>
+                <a class="btn ghost" href="sample.html">See a sample</a>
+            </div>
+            <div class="stat-row">
+                <div class="stat">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Core sections</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">3 min</div>
+                    <div class="stat-label">Setup time</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Student owned</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-card" id="sample-profile">
+            <div class="card profile-snapshot">
+                <div class="snapshot-header">
+                    <div class="avatar">AS</div>
+                    <div>
+                        <h2>Ananya S.</h2>
+                        <p class="muted">Grade 10, OIS</p>
+                    </div>
+                </div>
+                <div class="snapshot-tags">
+                    <span>Robotics</span>
+                    <span>Public Speaking</span>
+                    <span>Python</span>
+                </div>
+                <div class="snapshot-grid">
+                    <div>
+                        <h3>Achievements</h3>
+                        <ul>
+                            <li>Finalist, State Science Fair</li>
+                            <li>Math Olympiad Silver</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Activities</h3>
+                        <ul>
+                            <li>Debate Club Captain</li>
+                            <li>Robotics Team</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="snapshot-footer">
+                    <span class="chip">Certificates uploaded</span>
+                    <span class="chip">Updated weekly</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="container stack">
+    <section class="card section">
+        <h2>Why students use Studentfolio</h2>
+        <div class="three-col">
+            <div>
+                <h3>Clear structure</h3>
+                <p>Organize grades, achievements, and activities in dedicated sections so reviewers can scan quickly.</p>
+            </div>
+            <div>
+                <h3>Student friendly</h3>
+                <p>Simple language, quick setup, and guided prompts that help you describe your impact.</p>
+            </div>
+            <div>
+                <h3>Professional look</h3>
+                <p>A clean, LinkedIn-inspired layout that feels polished without being overwhelming.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card section">
+        <h2>What you can include</h2>
+        <div class="grid-cards">
+            <div class="mini-card">
+                <h3>Skills</h3>
+                <p>List technical, creative, or leadership strengths in a crisp tag format.</p>
+            </div>
+            <div class="mini-card">
+                <h3>Achievements</h3>
+                <p>Highlight awards, competitions, or milestones with context.</p>
+            </div>
+            <div class="mini-card">
+                <h3>Extracurriculars</h3>
+                <p>Show clubs, teams, volunteering, and personal projects.</p>
+            </div>
+            <div class="mini-card">
+                <h3>Certificates</h3>
+                <p>Upload documents and store the file names for easy reference.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card section callout">
+        <div>
+            <h2>Ready to build your profile?</h2>
+            <p>Start with the profile form and preview your layout instantly.</p>
+        </div>
+        <a class="btn primary" href="profile.html">Get started</a>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>Studentfolio is designed for students to highlight learning and growth.</p>
+        <p class="muted">No social feeds, just your achievements.</p>
+    </div>
+</footer>
+</body>
+</html>

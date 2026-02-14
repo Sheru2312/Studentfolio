@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sample Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Create Profile</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="certificates-section.html">Certificates</a>
+            <a class="active" href="sample.html" aria-current="page">Sample</a>
+            <a href="login.html">Login</a>
+        </div>
+        <form class="nav-search" action="people.html" method="get">
+            <input class="search-input nav-search-input" type="search" name="q" placeholder="Search students">
+            <a class="btn ghost nav-search-button" href="people.html">Directory</a>
+        </form>
+    </div>
+</nav>
+
+<main class="container stack profile-page">
+    <section class="profile-hero-card">
+        <div class="profile-cover"></div>
+        <div class="profile-hero-body">
+            <div class="profile-avatar-xl">AS</div>
+            <div class="profile-title-block">
+                <h1>Ananya Sharma</h1>
+                <p class="muted">Grade 10 · OIS · Mumbai</p>
+                <p class="headline">Robotics builder with a passion for community science outreach.</p>
+                <div class="profile-meta-row">
+                    <span class="chip">STEM focus</span>
+                    <span class="chip">Leadership</span>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <a class="btn primary" href="profile.html">Create your profile</a>
+                <a class="btn ghost" href="people.html">View directory</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="profile-layout-linked">
+        <section class="profile-main">
+            <div class="card profile-section">
+                <h2>About</h2>
+                <p class="muted">Curious problem-solver who loves building robots and helping younger students learn to code. Currently exploring design thinking and mechanical engineering.</p>
+            </div>
+            <div class="card profile-section">
+                <h2>Achievements</h2>
+                <p class="muted">Finalist, State Science Fair. Math Olympiad Silver Medalist.</p>
+            </div>
+            <div class="card profile-section">
+                <h2>Extracurriculars</h2>
+                <p class="muted">Debate Club Captain, Robotics Team Lead, Community Coding Mentor.</p>
+            </div>
+        </section>
+
+        <aside class="profile-side">
+            <div class="card profile-sidebar-card">
+                <h3>Skills</h3>
+                <div class="tag-list">
+                    <span>Python</span>
+                    <span>Arduino</span>
+                    <span>Public Speaking</span>
+                    <span>CAD Design</span>
+                </div>
+            </div>
+            <div class="card profile-sidebar-card">
+                <h3>Certificates</h3>
+                <ul class="mini-list">
+                    <li>Robotics Foundations - STEM League</li>
+                    <li>Intro to CAD - Future Engineers</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

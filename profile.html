@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a class="active" href="profile.html" aria-current="page">Create Profile</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="certificates-section.html">Certificates</a>
+            <a href="sample.html">Sample</a>
+            <a href="login.html">Login</a>
+        </div>
+        <form class="nav-search" action="people.html" method="get">
+            <input class="search-input nav-search-input" type="search" name="q" placeholder="Search students">
+            <a class="btn ghost nav-search-button" href="people.html">Directory</a>
+        </form>
+    </div>
+</nav>
+
+<main class="container stack">
+    <section class="card section">
+        <div class="section-header">
+            <div>
+                <h1>Create your student profile</h1>
+                <p class="lede">Fill in the essentials and preview the profile card instantly. Your data stays on this device.</p>
+            </div>
+            <span class="status-pill" id="save-status">Not saved</span>
+        </div>
+    </section>
+
+    <section class="profile-layout">
+        <form class="card form-card" id="profile-form">
+            <div class="form-grid">
+                <div>
+                    <label for="full-name">Full name</label>
+                    <input id="full-name" name="fullName" type="text" placeholder="e.g. Aarav Mehta" required>
+                </div>
+                <div>
+                    <label for="grade">Grade</label>
+                    <input id="grade" name="grade" type="text" placeholder="e.g. Grade 9" required>
+                </div>
+                <div>
+                    <label for="school">School</label>
+                    <input id="school" name="school" type="text" placeholder="e.g. DAIS" required>
+                </div>
+                <div>
+                    <label for="location">City / Region</label>
+                    <input id="location" name="location" type="text" placeholder="e.g. Austin, TX">
+                </div>
+            </div>
+
+            <label for="headline">Profile headline</label>
+            <input id="headline" name="headline" type="text" placeholder="Curious problem-solver focused on robotics and design">
+
+            <label for="about">About</label>
+            <textarea id="about" name="about" placeholder="Share a short summary about your interests and goals."></textarea>
+
+            <label for="skills">Skills (comma separated)</label>
+            <input id="skills" name="skills" type="text" placeholder="Python, Public Speaking, Figma">
+
+            <label for="achievements">Achievements</label>
+            <textarea id="achievements" name="achievements" placeholder="List awards, competitions, or milestones."></textarea>
+
+            <label for="activities">Extracurricular activities</label>
+            <textarea id="activities" name="activities" placeholder="Clubs, sports, volunteering, personal projects."></textarea>
+
+            <label for="certificates">Upload certificates (PDF or images)</label>
+            <label class="file-drop" for="certificates">
+                <input id="certificates" name="certificates" type="file" multiple accept=".pdf,image/*">
+                <span>Drop files here or click to upload</span>
+            </label>
+            <div class="file-list" id="file-list">No files selected</div>
+
+            <div class="form-actions">
+                <button class="btn primary" type="submit">Save profile</button>
+                <button class="btn ghost" type="button" id="clear-profile">Clear</button>
+            </div>
+        </form>
+
+        <aside class="card preview-card" id="preview-card">
+            <div class="preview-header">
+                <div class="avatar" id="preview-avatar">JL</div>
+                <div>
+                    <h2 id="preview-name">Your Name</h2>
+                    <p class="muted" id="preview-meta">Grade, School</p>
+                </div>
+            </div>
+            <p class="preview-headline" id="preview-headline">Profile headline will appear here.</p>
+            <div class="preview-tags" id="preview-skills"></div>
+            <div class="preview-block">
+                <h3>Achievements</h3>
+                <p id="preview-achievements" class="muted">Add achievements to see them here.</p>
+            </div>
+            <div class="preview-block">
+                <h3>Activities</h3>
+                <p id="preview-activities" class="muted">Add activities to see them here.</p>
+            </div>
+            <div class="preview-block">
+                <h3>Certificates</h3>
+                <ul id="preview-certificates" class="mini-list"></ul>
+            </div>
+        </aside>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

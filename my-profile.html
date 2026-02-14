@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Create Profile</a>
+            <a class="active" href="my-profile.html" aria-current="page">My Profile</a>
+            <a href="certificates-section.html">Certificates</a>
+            <a href="sample.html">Sample</a>
+            <a href="login.html">Login</a>
+        </div>
+        <form class="nav-search" action="people.html" method="get">
+            <input class="search-input nav-search-input" type="search" name="q" placeholder="Search students">
+            <a class="btn ghost nav-search-button" href="people.html">Directory</a>
+        </form>
+    </div>
+</nav>
+
+<main class="container stack profile-page student-profile" id="my-profile">
+    <section class="profile-hero-card" id="my-profile-card">
+        <div class="profile-cover"></div>
+        <div class="profile-hero-body">
+            <div class="profile-avatar-xl" id="my-avatar">SF</div>
+            <div class="profile-title-block">
+                <h1 id="my-name">Your Name</h1>
+                <p class="muted" id="my-meta">Grade, School</p>
+                <p class="headline" id="my-headline">Profile headline will appear here.</p>
+                <div class="profile-meta-row">
+                    <span class="chip">Profile status</span>
+                    <span class="muted">Updated: <span id="my-updated">Not saved yet</span></span>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <a class="btn ghost" href="profile.html">Edit profile</a>
+                <a class="btn primary" href="profile.html">Create profile</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="profile-layout-linked">
+        <section class="profile-main">
+            <div class="card profile-section">
+                <h2>Achievements</h2>
+                <p id="my-achievements" class="muted">Add achievements to see them here.</p>
+            </div>
+            <div class="card profile-section">
+                <h2>Activities</h2>
+                <p id="my-activities" class="muted">Add activities to see them here.</p>
+            </div>
+        </section>
+
+        <aside class="profile-side">
+            <div class="card profile-sidebar-card">
+                <h3>Skills</h3>
+                <div class="tag-list" id="my-skills"></div>
+                <p class="muted">Add skills in your profile to highlight your strengths.</p>
+            </div>
+            <div class="card profile-sidebar-card">
+                <h3>Certificates</h3>
+                <ul id="my-certificates" class="mini-list"></ul>
+                <p class="muted">Tip: Upload PDFs or images in the Create Profile page.</p>
+            </div>
+        </aside>
+    </div>
+
+    <section class="card section notice is-hidden" id="my-empty">
+        <h2>No saved profile yet</h2>
+        <p>Create your profile to see it here. Your data is saved locally in this browser.</p>
+    </section>
+
+    <section class="card section">
+        <div class="section-header">
+            <div>
+                <h2>Need to update your info?</h2>
+                <p class="lede">Jump back to the profile form to add new achievements or certificates.</p>
+            </div>
+            <a class="btn primary" href="profile.html">Create profile</a>
+        </div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

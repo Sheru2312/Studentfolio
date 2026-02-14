@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Create Profile</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="certificates-section.html">Certificates</a>
+            <a href="sample.html">Sample</a>
+            <a href="login.html">Login</a>
+        </div>
+        <form class="nav-search" action="people.html" method="get">
+            <input class="search-input nav-search-input" type="search" name="q" placeholder="Search students">
+            <a class="btn ghost nav-search-button" href="people.html">Directory</a>
+        </form>
+    </div>
+</nav>
+
+<main class="container stack" id="people-page">
+    <section class="card section">
+        <div class="section-header">
+            <div>
+                <h1>Student directory</h1>
+                <p class="lede">Search the sample Studentfolio community to discover skills and interests.</p>
+            </div>
+            <div class="search-bar">
+                <input id="people-search" class="search-input" type="search" placeholder="Search by name, skill, or club">
+            </div>
+        </div>
+        <p class="muted" id="people-result"></p>
+    </section>
+
+    <section class="people-list" id="people-list"></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

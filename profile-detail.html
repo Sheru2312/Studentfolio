@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="index.html">
+            <span class="brand-mark"></span>
+            <span>Studentfolio</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Create Profile</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="certificates-section.html">Certificates</a>
+            <a href="sample.html">Sample</a>
+            <a href="login.html">Login</a>
+        </div>
+        <form class="nav-search" action="people.html" method="get">
+            <input class="search-input nav-search-input" type="search" name="q" placeholder="Search students">
+            <a class="btn ghost nav-search-button" href="people.html">Directory</a>
+        </form>
+    </div>
+</nav>
+
+<main class="container stack profile-page student-profile" id="profile-detail">
+    <section class="profile-hero-card detail-section" id="detail-header">
+        <div class="profile-cover"></div>
+        <div class="profile-hero-body">
+            <div class="profile-avatar-xl" id="detail-avatar">SF</div>
+            <div class="profile-title-block">
+                <h1 id="detail-name">Student Name</h1>
+                <p class="muted" id="detail-meta">Grade, School</p>
+                <p class="headline" id="detail-headline">Focus area or headline</p>
+                <div class="profile-meta-row">
+                    <span class="chip">Student profile</span>
+                    <span class="chip">Community member</span>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <a class="btn ghost" href="people.html">Back to directory</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="profile-layout-linked detail-section">
+        <section class="profile-main">
+            <div class="card profile-section">
+                <h2>About</h2>
+                <p id="detail-about" class="muted">Profile summary will appear here.</p>
+            </div>
+            <div class="card profile-section">
+                <h2>Achievements</h2>
+                <p id="detail-achievements" class="muted"></p>
+            </div>
+            <div class="card profile-section">
+                <h2>Extracurriculars</h2>
+                <p id="detail-activities" class="muted"></p>
+            </div>
+        </section>
+
+        <aside class="profile-side">
+            <div class="card profile-sidebar-card">
+                <h3>Skills</h3>
+                <div class="tag-list" id="detail-skills"></div>
+            </div>
+            <div class="card profile-sidebar-card">
+                <h3>Certificates</h3>
+                <ul class="mini-list" id="detail-certificates"></ul>
+            </div>
+        </aside>
+    </div>
+
+    <section class="card section notice is-hidden" id="detail-missing">
+        <h2>Profile not found</h2>
+        <p>This student profile could not be loaded from the directory.</p>
+        <a class="btn primary" href="people.html">Return to directory</a>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
